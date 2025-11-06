@@ -129,3 +129,16 @@ Checkout: A simple form to collect customer details (name/email) before finalizi
 Receipt Modal: Displays a confirmation and a mock receipt (including a timestamp and total) after successful checkout.
 
 Note: The mock database (backend/db.js) is reset every time the Node server is restarted, so your cart will be empty upon server reboot.
+
+Screenshots:
+
+<img width="1823" height="870" alt="image" src="https://github.com/user-attachments/assets/5195ef40-5a92-4ae0-b16c-4603f0f049df" />
+<br>
+
+<img width="1797" height="731" alt="image" src="https://github.com/user-attachments/assets/d4afb4af-0276-4782-8057-3f6e7a951cf6" />
+<br>
+<img width="865" height="624" alt="image" src="https://github.com/user-attachments/assets/d0d69e1a-75b5-4adf-9840-b969323fd9c6" />
+<br>
+<img width="777" height="727" alt="image" src="https://github.com/user-attachments/assets/2b8008b4-04b8-475f-9dbe-f37700c64c9f" />
+
+
